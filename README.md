@@ -9,6 +9,8 @@ The SDK defines Runtime Protocol v1. Hosts launch runtimes through [go-plugin](h
 
 ## Install
 
+For new code, use `github.com/devsy-org/devsy/runtime-sdk`. The instructions below are for the old module.
+
 Go 1.26+:
 
 ```sh
