@@ -1,3 +1,4 @@
+// Deprecated: use github.com/devsy-org/devsy/runtime-sdk instead.
 module github.com/devsy-org/devsy-runtime-sdk
 
 go 1.26.0

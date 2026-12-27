@@ -1,5 +1,10 @@
 # Devsy Runtime SDK
 
+> **No longer maintained.** This code now lives in
+> [devsy-org/devsy](https://github.com/devsy-org/devsy/tree/main/runtime-sdk) as the module
+> `github.com/devsy-org/devsy/runtime-sdk`. Published versions keep working, but they get
+> no more fixes.
+
 The SDK defines Runtime Protocol v1. Hosts launch runtimes through [go-plugin](https://github.com/hashicorp/go-plugin) over gRPC. Runtimes manage workspaces and run commands.
 
 ## Install
