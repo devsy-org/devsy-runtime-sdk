@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.1](https://github.com/devsy-org/devsy-runtime-sdk/compare/v1.7.0...v1.7.1) (2026-12-27)
+
+
+### Bug Fixes
+
+* mark the module as no longer maintained ([#39](https://github.com/devsy-org/devsy-runtime-sdk/issues/39)) ([a70e474](https://github.com/devsy-org/devsy-runtime-sdk/commit/a70e474a42b95b1768a2bf00fd61cbbf3baa1c71))
+
 ## [1.7.0](https://github.com/devsy-org/devsy-runtime-sdk/compare/v1.6.0...v1.7.0) (2026-11-21)
 
 
